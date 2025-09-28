@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FaceRec", "FaceRec\FaceRec.csproj", "{C2B89531-2381-40DA-9B78-41A65B77F8ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataLibrary", "DataLibrary\DataLibrary.csproj", "{FE9971F0-B530-4E9B-9D86-E77177EBB118}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppUI", "AppUI\AppUI.csproj", "{3BFDF77E-15FF-4194-A826-940C8B5CEE91}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2B89531-2381-40DA-9B78-41A65B77F8ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2B89531-2381-40DA-9B78-41A65B77F8ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2B89531-2381-40DA-9B78-41A65B77F8ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2B89531-2381-40DA-9B78-41A65B77F8ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE9971F0-B530-4E9B-9D86-E77177EBB118}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE9971F0-B530-4E9B-9D86-E77177EBB118}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE9971F0-B530-4E9B-9D86-E77177EBB118}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE9971F0-B530-4E9B-9D86-E77177EBB118}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BFDF77E-15FF-4194-A826-940C8B5CEE91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BFDF77E-15FF-4194-A826-940C8B5CEE91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BFDF77E-15FF-4194-A826-940C8B5CEE91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BFDF77E-15FF-4194-A826-940C8B5CEE91}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD5D3E28-DCAD-4B94-9A08-F378F4405910}
+	EndGlobalSection
+EndGlobal

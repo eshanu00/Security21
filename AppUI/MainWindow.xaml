@@ -1,0 +1,29 @@
+﻿<Window x:Class="AppUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AppUI"
+        mc:Ignorable="d"
+        Title="Security21" Height="450" Width="800">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Navigation Panel -->
+        <StackPanel Grid.Column="0" Background="#252526">
+            <RadioButton Content="Home" Style="{StaticResource MenuButtonStyle}" 
+                         IsChecked="True" Command="{Binding NavigateCommand}" CommandParameter="Home"/>
+            <RadioButton Content="Reports" Style="{StaticResource MenuButtonStyle}" 
+                         Command="{Binding NavigateCommand}" CommandParameter="Reports"/>
+            <RadioButton Content="Settings" Style="{StaticResource MenuButtonStyle}" 
+                         Command="{Binding NavigateCommand}" CommandParameter="Settings"/>
+        </StackPanel>
+
+        <!-- Content Frame -->
+        <Frame Grid.Column="1" Name="MainFrame" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
